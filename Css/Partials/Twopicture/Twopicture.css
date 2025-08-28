@@ -1,0 +1,18 @@
+@import url(./Twopicture.css);
+
+.two{
+    display: flex;
+    width: 90%;
+    margin: 25px auto;
+    justify-content: center;
+    gap: 15px;
+}
+.two div{
+    width: 40%;
+    display: flex;
+    margin: 0 25px;
+}
+.two img{
+    width: 110%;
+    border-radius: 15px;
+}

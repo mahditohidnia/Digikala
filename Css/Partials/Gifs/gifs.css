@@ -1,0 +1,19 @@
+@import url(./gifs.css);
+
+
+.gif{
+    display: flex;
+    width: 90%;
+    margin: 25px auto;
+    justify-content: center;
+}
+.gif div{
+    width: 25%;
+    display: flex;
+    margin: 0 25px;
+
+}
+.gif img{
+    width: 110%;
+    border-radius: 15px;
+}

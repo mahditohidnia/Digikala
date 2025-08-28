@@ -1,0 +1,33 @@
+@import url(./Footer2.css);
+
+footer.two>div.box{
+    width: 100%;
+    margin: auto;
+    padding: 20px 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    direction: rtl;
+}
+
+footer.two>div.box>div{
+    width: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer.two>div.box>div>a{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #3F4064;
+    font-size: 13px;
+    padding-top: 10px;
+    text-align: center;
+}
+footer.two>div.box>div>a>img{
+    width: 65%;
+}

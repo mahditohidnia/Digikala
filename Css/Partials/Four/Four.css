@@ -1,0 +1,103 @@
+@import url(./Four.css);
+
+.box4 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 93%;
+  margin: 17px auto;
+  border: 1px #e0e0e2 solid;
+  border-radius: 20px;
+  justify-content: space-between;
+  align-items: center;
+}
+.saat {
+  flex-flow: column;
+  flex-wrap: wrap;
+  width: 25%;
+  border: 1px #e0e0e2 solid;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+}
+.box4 .matn {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  direction: rtl;
+  width: 100%;
+  padding-top: 15px;
+  padding-right: 25px;
+  padding-bottom: 17px;
+}
+.box4 .matn p {
+  font-size: 12px;
+  color: #81858b;
+}
+.box4 .matn h3 {
+  font-size: 15px;
+}
+.aksa {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+.aksa > a {
+  width: 45%;
+  display: flex;
+  flex-wrap: wrap;
+  direction: rtl;
+  justify-content: center;
+  align-items: center;
+  border: 1px #e0e0e2 solid;
+  padding: 15px 0;
+  border-top: none;
+}
+.aksa img {
+  width: 80%;
+}
+.aksa a.no-border-right {
+  border-right: none;
+}
+.aksa a.no-border-bottom {
+  border-bottom: none;
+}
+.aksa a.no-border-left {
+  border-left: none;
+}
+.moshahede {
+  display: flex;
+  padding: 15px 0;
+}
+.moshahede a {
+  display: flex;
+  direction: rtl;
+  align-items: center;
+  text-decoration: none;
+  color: #19bfd3;
+  justify-content: center;
+  font-size: 12px;
+}
+/* section.four > div.box4 > div.item1 {
+  border-radius: 0 20px 20px 0;
+}
+
+section.four > div.box4 > div.item2 {
+  border-radius: 20px 0 0 20px;
+} */
+#br-none {
+  border-right: none;
+  border-bottom: none;
+}
+#brb-none {
+  border-bottom: none;
+}
+#brt-none {
+  border-bottom: none;
+}

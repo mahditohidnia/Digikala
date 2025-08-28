@@ -1,0 +1,56 @@
+@import url(./item.css);
+
+.ten {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+}
+.items {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+.ten a {
+  text-decoration: none;
+  color: #3f4064;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column;
+  width: 15%;
+}
+.each {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  /* width: 10%; */
+  justify-content: center;
+}
+.img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+div.img > img {
+  height: 50px;
+}
+.matn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 0;
+  text-align: center;
+  line-height: 20px;
+  font-size: 12px;
+}
+.noghte{
+  background-color: #f0f0f1;
+  border-radius: 50%;
+  display: flex;
+  width: 100%;
+}

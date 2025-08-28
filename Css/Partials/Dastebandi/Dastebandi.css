@@ -1,0 +1,61 @@
+@import url(./Dastebandi.css);
+
+.dastebandi > .box {
+  width: 80%;
+  margin: 25px auto;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+}
+.dastebandi .text > p {
+  font-size: 20px;
+}
+.dastebandi .text {
+  padding-bottom: 30px;
+}
+.dastebandi > .box > .items {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  direction: rtl;
+  flex-wrap: wrap;
+  gap: 7px 32px;
+}
+.dastebandi > .box > .items > a {
+  width: 10%;
+  text-decoration: none;
+  color: black;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-flow: column;
+  margin: 10px 0;
+}
+.dastebandi > .box > .items > a > div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column;
+}
+.dastebandi > .box > .items > a > div > .img {
+  width: 100%;
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.dastebandi > .box > .items > a > div > .img > img {
+  width: 90%;
+  height: 90%;
+}
+.dastebandi>.box>.items>a>div>.maatn>p{
+    text-align: center;
+    line-height: 23px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 7px 0;
+}

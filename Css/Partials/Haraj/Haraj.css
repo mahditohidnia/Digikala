@@ -1,0 +1,120 @@
+@import url(./Haraj.css);
+
+.haraj > .box {
+  display: flex;
+  width: 93%;
+  margin: 17px auto;
+  border: 1px #e0e0e2 solid;
+  border-radius: 20px;
+  margin: auto;
+  padding: 0 10px;
+  border-radius: 20px;
+  /* direction: rtl; */
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+  border: 1px solid #e0e0e2;
+}
+.haraj > .box > .matnnn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 15px 20px;
+}
+.haraj > .box > .matnnn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  text-decoration: none;
+  text-align: center;
+}
+.haraj > .box > .matnnn > img {
+  padding-left: 10px;
+}
+.haraj > .box > .items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.haraj > .box > .items > .item {
+  display: flex;
+  /* flex-flow: column; */
+  width: 16.5%;
+  flex-wrap: wrap;
+}
+.haraj > .box > .items > .item > a > .each > img {
+  width: 75%;
+}
+.haraj > .box > .items > .item > a > .each > .price {
+  display: flex;
+  width: 100%;
+  padding: 0 10px;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 5px;
+}
+.haraj > .box > .items > .item > a {
+  display: flex;
+  text-decoration: none;
+  color: black;
+}
+.haraj > .box > .items > .item > a > .each > .price > .svg {
+  width: 10%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.haraj > .box > .items > .item > a > .each > .price > .komaki {
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #3f4064;
+  padding-left: 3px;
+}
+.haraj > .box > .items > .item > a > .each > .price > .komaki > .off {
+  background-color: #d32f2f;
+  font-size: 17px;
+  border-radius: 15px;
+  padding: 2px 4px;
+  color: white;
+  font-size: 13px;
+  margin-left: 8px;
+  
+}
+.haraj > .box > .items > .item > a > .each > .second-price {
+  width: 100%;
+  color: #c4c6c8;
+  text-decoration: 1px solid #c4c6c8 line-through;
+  display: flex;
+  /* justify-content: end; */
+  padding-top: 4%;
+  padding-bottom: 5%;
+  font-size: 14px;
+  padding-left: 30px;
+}
+.haraj > .box > .items > .item > a > .each {
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  /* padding-bottom: 20px; */
+  /* padding-left: 10px; */
+  /* padding-right: 10px; */
+  border-bottom: 1px solid #e0e0e2;
+  border-left: 1px solid #e0e0e2;
+}
+#none-border {
+  border-left: none;
+}
+#none-border1{
+    border-left: none;
+}
+#none-border2{
+    border-left: none;
+}
+.haraj > .box > .items > .item > a > .bedone{
+  border-bottom: none;
+}

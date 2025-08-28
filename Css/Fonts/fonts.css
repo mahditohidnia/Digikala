@@ -1,0 +1,6 @@
+@import url(./fonts.css);
+
+@font-face {
+    font-family: IranYekanMedium;
+    src: url(../../Yekan/IRANYekanMedium.ttf);
+}
